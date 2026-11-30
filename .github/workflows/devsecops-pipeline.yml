@@ -38,7 +38,7 @@ jobs:
       - name: Build Hardened Docker Image
         run: docker build -t student-portal-api:ci ./app
       - name: Run Trivy Vulnerability Scanner
-        uses: aquasecurity/trivy-action@0.24.0
+        uses: aquasecurity/trivy-action@master
         with:
           image-ref: 'student-portal-api:ci'
           format: 'table'
