@@ -1,3 +1,10 @@
+LINK : https://zero-trust-student-portal.onrender.com/docs
+
+
+-> https://dashboard.render.com/[ Render Dashboard ]
+
+
+
 # Zero-Trust Multi-Tenant Cloud Architecture: Student Training & WhatsApp Notification Portal
 
 A cloud-native, security-first microservice architecture designed to simulate a student course-enrollment portal with automated WhatsApp webhook notifications. Built with **Infrastructure-as-Code (Terraform)**, **hardened Docker containers**, **Kubernetes NetworkPolicies**, and an automated **DevSecOps CI/CD pipeline**.
