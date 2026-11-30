@@ -5,7 +5,7 @@ A cloud-native, security-first microservice architecture designed to simulate a 
 ---
 
 ## 🎯 Project Motivation & Domain Context
-Modern EdTech and SaaS platforms—such as college training portals and automated WhatsApp Business notification hubs—handle sensitive student Personally Identifiable Information (PII) alongside external third-party API webhooks. 
+Modern EdTech and SaaS platforms-such as college training portals and automated WhatsApp Business notification hubs-handle sensitive student Personally Identifiable Information (PII) alongside external third-party API webhooks. 
 
 This project demonstrates how to engineer such a platform using **Zero-Trust network principles**, ensuring that even if an external-facing API container is compromised, lateral movement to internal databases or unauthorized egress traffic is strictly blocked at both the cloud infrastructure (VPC) and container orchestration (Kubernetes) layers.
 
