@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: student-portal-api
+  namespace: student-portal
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: student-portal-api
+  template:
+    metadata:
+      labels:
+        app: student-portal-api
+        tier: backend
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1001
+        fsGroup: 1001
+      containers:
+        - name: api
+          image: student-portal-api:v1
+          ports:
+            - containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: student-portal-api-svc
+  namespace: student-portal
+spec:
+  selector:
+    app: student-portal-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
