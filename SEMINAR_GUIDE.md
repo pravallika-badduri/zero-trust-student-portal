@@ -1,3 +1,14 @@
+*******   MAIN ******
+{
+"We built and deployed the secure backend API rather than a decorative frontend UI. This Swagger UI page is auto-generated from our backend code so anyone can inspect the endpoints, see the required data structure, and test live requests directly in the browser."
+}
+
+IF THEY ASK FRONTEND IS LIKE THIS TELL THIS
+
+
+
+
+
 # 🎓 Complete Seminar & Memory Refresh Guide
 **Project:** Zero-Trust Multi-Tenant Cloud Architecture: Student Training & WhatsApp Notification Portal
 
