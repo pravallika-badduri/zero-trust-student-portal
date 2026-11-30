@@ -5,6 +5,10 @@
 
 IF THEY ASK FRONTEND IS LIKE THIS TELL THIS
 
+[What you are looking at on your screen right now isn't a finished visual website or a user-facing app—it's Swagger UI, an automatic API testing page generated directly from your backend code (main.py and models.py).
+
+Because you deployed the backend server (app) on Render without building a separate visual web frontend (like a styled React or HTML login/enrollment page), FastAPI gives you this raw developer dashboard instead.]
+
 
 
 
